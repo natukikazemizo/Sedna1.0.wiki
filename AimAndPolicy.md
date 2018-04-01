@@ -74,4 +74,6 @@ I hope that you create anything which greater than my works.
  * 接尾語  
    .L .R .Fr .Bk .Top .Bot
 
-
+# 終端条件 Terminator
+## 本プロジェクトの終了条件
+ * 個人が一人で10万円程度のPCを使用して，リアルタイム以上の速度でアニメーションを作成するアプリケーションが月額3000円以下の値段で公開される。
