@@ -43,6 +43,5 @@
 
 **My Contents**
 * [私の目標・雑想](https://docs.google.com/spreadsheets/d/1nmoA5zcwitd4cdMgtMh2mfDfgS2Clr1NQiik46KmA6o/edit?usp=sharing)
-* [学習事項](MyStudies)
 * [各種調査](Research)
 * [トレーラ分析](MovieTrailerAnalysis)
