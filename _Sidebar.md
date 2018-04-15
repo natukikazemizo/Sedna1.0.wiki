@@ -14,10 +14,6 @@
 * [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
 
 **Dorothy's DE**
-* [ドロシー](Dorothy)
-* [ロリス](Loris)
-* [DIS](DIS)
-* [検討中キャラ](DDECharactors)
 * [アイテム](DDEItems)
 * [舞台装置](DDEStageSettings)
 * [エフェクト](DDEEffects)
