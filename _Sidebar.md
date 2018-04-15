@@ -15,10 +15,6 @@
 **Check Lists**
 * [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
 
-**Dorothy's DE**
-* [制御構造](DDEControlStructure)  
-* [バグ](DDEBugs)  
-
 **Materials**
 * [テーマ管理](https://docs.google.com/spreadsheets/d/1KIv0g0Si6Iu4HCHLKfSH6VxjEp0nUecnMUJn7HN2zvU/edit?usp=sharing)
 * [キャラクター](https://docs.google.com/spreadsheets/d/1-CQbKmNmUbcDoMpac9clkMlGkhk1-Y8eSSMr9D-_mT8/edit?usp=sharing)
