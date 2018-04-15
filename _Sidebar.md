@@ -11,7 +11,6 @@
 * [Tips](Tips)
 
 **Check Lists**
-* [アニメーション](Animation-Check-List)
 * [システム](SystemCheckList)
 
 **Dorothy's DE**
