@@ -30,7 +30,7 @@
 * [バグ](DDEBugs)  
 
 **Materials**
-* [テーマ](Motif)
+* [テーマ管理](https://docs.google.com/spreadsheets/d/1KIv0g0Si6Iu4HCHLKfSH6VxjEp0nUecnMUJn7HN2zvU/edit?usp=sharing)
 * [断念した機能](GiveUpIdeas)
 
 **Test Arts**
