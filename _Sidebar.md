@@ -27,6 +27,7 @@
 * [テーマ管理](https://docs.google.com/spreadsheets/d/1KIv0g0Si6Iu4HCHLKfSH6VxjEp0nUecnMUJn7HN2zvU/edit?usp=sharing)
 * [キャラクター](https://docs.google.com/spreadsheets/d/1-CQbKmNmUbcDoMpac9clkMlGkhk1-Y8eSSMr9D-_mT8/edit?usp=sharing)
 * [道具](https://docs.google.com/spreadsheets/d/1SHXj7mUJWEN_0W9Daeei-BDd3cgxXtb2tWSGOe33BOY/edit?usp=sharing)
+* [設計書](https://docs.google.com/spreadsheets/d/1X_PB9LuC4qvNMDLNqaYBcxXQsnViQ_bLGm-LpXSmS6o/edit?usp=sharing)
 * [断念した機能](GiveUpIdeas)
 
 **Test Arts**
