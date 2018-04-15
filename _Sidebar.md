@@ -16,10 +16,6 @@
 * [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
 
 **Dorothy's DE**
-* [アイテム](DDEItems)
-* [舞台装置](DDEStageSettings)
-* [エフェクト](DDEEffects)
-* [総合デザイン](DDEDesign)
 * [自動中割り](DDEAutoBreakDown)
 * [コンポジット](DDEComposite)
 * [コントローラ](DDEController)
