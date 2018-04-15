@@ -1,1 +1,1 @@
-[Home](Home)/[基本情報](basicInfo)/[目標と開発方針](AimAndPolicy)/[マニュアル](Manual_JP)/[データ構造](Structure)/[使用技術](Technology)/[FAQ](FAQ)/[参考情報](Reference)/[周辺ツール](Tools)/[リリース履歴](History)/[Tips](Tips)
+[Home](Home)/[基本情報](basicInfo)/[目標と開発方針](AimAndPolicy)/<!--[マニュアル](Manual_JP)/[データ構造](Structure)/[使用技術](Technology)/[FAQ](FAQ)/-->[参考情報](Reference)/[周辺ツール](Tools)/[リリース履歴](History)/[Tips](Tips)
