@@ -11,7 +11,7 @@
 * [Tips](Tips)
 
 **Check Lists**
-* [システム](SystemCheckList)
+* [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
 
 **Dorothy's DE**
 * [テーマ](DDEMotif)(DDE用)
