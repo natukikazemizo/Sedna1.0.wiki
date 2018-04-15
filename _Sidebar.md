@@ -14,7 +14,6 @@
 * [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
 
 **Dorothy's DE**
-* [テーマ](DDEMotif)(DDE用)
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
 * [DIS](DIS)
@@ -31,7 +30,7 @@
 * [バグ](DDEBugs)  
 
 **Materials**
-* [テーマ](Motif)(DDE以外用)
+* [テーマ](Motif)
 * [断念した機能](GiveUpIdeas)
 
 **Test Arts**
