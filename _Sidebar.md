@@ -21,12 +21,6 @@
 * [道具](https://docs.google.com/spreadsheets/d/1SHXj7mUJWEN_0W9Daeei-BDd3cgxXtb2tWSGOe33BOY/edit?usp=sharing)
 * [設計書](https://docs.google.com/spreadsheets/d/1X_PB9LuC4qvNMDLNqaYBcxXQsnViQ_bLGm-LpXSmS6o/edit?usp=sharing)
 
-
-**Test Arts**
-* [Testable Easily](TestableEasily)
-* [作業フロー](WorkFlow)
-
-
 **My Contents**
 * [私の目標・雑想](https://docs.google.com/spreadsheets/d/1nmoA5zcwitd4cdMgtMh2mfDfgS2Clr1NQiik46KmA6o/edit?usp=sharing)
 * [各種調査](Research)
