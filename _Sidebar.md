@@ -16,10 +16,6 @@
 * [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
 
 **Dorothy's DE**
-* [自動中割り](DDEAutoBreakDown)
-* [コンポジット](DDEComposite)
-* [コントローラ](DDEController)
-* [変形](DDETransformation)
 * [制御構造](DDEControlStructure)  
 * [バグ](DDEBugs)  
 
@@ -28,7 +24,7 @@
 * [キャラクター](https://docs.google.com/spreadsheets/d/1-CQbKmNmUbcDoMpac9clkMlGkhk1-Y8eSSMr9D-_mT8/edit?usp=sharing)
 * [道具](https://docs.google.com/spreadsheets/d/1SHXj7mUJWEN_0W9Daeei-BDd3cgxXtb2tWSGOe33BOY/edit?usp=sharing)
 * [設計書](https://docs.google.com/spreadsheets/d/1X_PB9LuC4qvNMDLNqaYBcxXQsnViQ_bLGm-LpXSmS6o/edit?usp=sharing)
-* [断念した機能](GiveUpIdeas)
+
 
 **Test Arts**
 * [Testable Easily](TestableEasily)
