@@ -16,4 +16,6 @@
 ## 全般
 * デザインで悩んだ時は，簡単なプロトタイプを複数用意して，そのなかから選べば良い
 
-
+## アドオン開発
+[はじめてのBlenderアドオン開発](https://legacy.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)  
+[Pythonで日本語が文字化けした場合のチェックポイント](http://d.hatena.ne.jp/artgear/20120122/1327226788)
