@@ -1,13 +1,13 @@
 # 参考情報 Reference  
 ## 参考情報:Web
-tomo＠web
-https://sites.google.com/site/tomo0web/home
 
-Blender
-http://cg.xyamu.net/Blender/
+[はじめてのBlenderアドオン開発](https://legacy.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)  
 
-Blender入門
-http://www.blender3d.biz/
+[tomo＠web](https://sites.google.com/site/tomo0web/home)
+
+[Blender](http://cg.xyamu.net/Blender/)
+
+[Blender入門](http://www.blender3d.biz/)
 
 ## 参考情報:書籍
 
