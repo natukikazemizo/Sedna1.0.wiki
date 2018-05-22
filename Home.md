@@ -1,4 +1,4 @@
-# β版古典的アニメ風動画開発環境のためのWiki
+# β版カートゥーン風動画開発環境のためのWiki
 ![Jump](wiki/animations/JumpToon.gif)
 [サンプルGifアニメーション](Sample_GifAnimation)    
 
