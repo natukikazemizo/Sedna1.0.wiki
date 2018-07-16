@@ -82,7 +82,7 @@ var a = 0
 if (a == 0) {
     document.write("a is 0.");
 } else if (a == 1) {
-    System.out.println("a is 1.");
+    document.write("a is 1.");
 } else {
     document.write("a is not in (0,1).");
 }
@@ -135,7 +135,7 @@ a = 0
 if a == 0:
     print('a is 0.')
 elif a == 1:
-    print('a isa 1.')
+    print('a is 1.')
 else:
     print('a is not in (0,1).')
 ```
@@ -145,7 +145,7 @@ else:
 SELECT
     CASE
     WHEN A = 0 THEN 'a is 0.'
-    WHEN A = 1 THEN 'a isa 1.'
+    WHEN A = 1 THEN 'a is 1.'
     ELSE 'a is not in (0,1).' END "RESULT"
 FROM
 (SELECT 1 AS A FROM DUAL);
@@ -157,7 +157,7 @@ Dim a As Integer = 0
 If a = 0 Then
     MsgBox "a is 0."
 ElseIf a = 1 Then
-    MsgBox "a isa 1."
+    MsgBox "a is 1."
 Else
     MsgBox "a is not in (0,1)."
 End If
@@ -169,7 +169,7 @@ Dim a As Integer = 0
 If a = 0 Then
     Console.WriteLine("a is 0.")
 ElseIf a = 1 Then
-    Console.WriteLine("a isa 1.")
+    Console.WriteLine("a is 1.")
 Else
     Console.WriteLine("a is not in (0,1).")
 End If
