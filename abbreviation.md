@@ -1,0 +1,7 @@
+# 略称 abbreviation  
+
+|略称|意味|
+|---|---|
+|D|オリジナルキャラクター Dorothy|
+|L|オリジナルキャラクター Loris|
+|D&L|オリジナルキャラクター DorothyとLoris|
