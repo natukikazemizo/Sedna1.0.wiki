@@ -1,4 +1,4 @@
-# 略称 abbreviation  
+# 略称 Abbreviation  
 
 |略称|意味|
 |---|---|
