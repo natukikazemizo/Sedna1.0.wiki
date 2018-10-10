@@ -5,3 +5,4 @@
 |D|オリジナルキャラクター Dorothy|
 |L|オリジナルキャラクター Loris|
 |D&L|オリジナルキャラクター DorothyとLoris|
+|N|N(Natukikazemizo)|
