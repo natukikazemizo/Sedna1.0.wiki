@@ -1,6 +1,7 @@
 **About This Project**  
 * [基本情報](basicInfo)
 * [目標と開発方針](AimAndPolicy)
+* [略称](abbreviation)
 <!--
 * [マニュアル](Manual_JP)
 * [データ構造](Structure)
