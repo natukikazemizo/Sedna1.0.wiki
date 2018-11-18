@@ -25,6 +25,7 @@ Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩�
 [マイルストーン](https://github.com/natukikazemizo/sedna/milestones)を参照してください
 ## システム構成
 [システム構成](https://docs.google.com/presentation/d/1JgQaVYmk-JMiznoa0bGVD-wuJ9zwrB0QBWartSeHEcA/edit?usp=sharing)(Googleスライド)
+[.blendファイル](BlendFiles)
 ## タスク管理
 [タスク管理](https://docs.google.com/spreadsheets/d/1w9W4hoqAu6IpB3NDFco2QEChG7c-nqG_PMeA12Devko/edit?usp=sharing)(Googleスプレッドシート)
 
