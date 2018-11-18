@@ -1,6 +1,7 @@
 # .blend ファイル
 ## 概要
 GitHubに1ファイル100MBのサイズ制限があるため，ファイルサイズが50MB程度になるように，ファイルを分割しています。
+(リンク先の「.blendファイルの関係」も参照のこと)[https://docs.google.com/presentation/d/12qe4pY-fDQZRFGdg1CIvMQi7zniehW-LdV_KAGODXcQ/edit?usp=sharing]
 ## 一覧
 |分類|ファイル名|内容|特記事項|
 |:-----------:|:-----------|:------------|:------------|
