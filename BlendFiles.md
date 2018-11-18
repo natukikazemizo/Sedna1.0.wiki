@@ -9,14 +9,14 @@ GitHubに1ファイル100MBのサイズ制限があるため，ファイルサ�
 |背景|BackGrounds.blend|背景||
 ||BackGrounds_Blender.blend|BlenderのUI||
 ||BackGrounds_Clouds.blend|雲||
-||BackGrounds_Forest.blend||森|
+||BackGrounds_Forest.blend|森||
 ||BackGrounds_Mountains.blend|山||
 ||BattleShipParts.blend|戦艦の部品 砲塔等||
 |DIS|Dis_light.blend|オリキャラDIS||
 |エフェクト|Effects.blend|エフェクト開発用|放置中|
-|文様|Emblem.blend|||
-|道具|Items.blend|||
-|機械の部品|Machine_Parts.blend|||
+|文様|Emblem.blend|文様||
+|道具|Items.blend|リグ無し道具||
+|機械の部品|Machine_Parts.blend|機械の部品||
 |リグ付き|Rigs_Actors.blend|俳優||
 ||Rigs_DandL.blend|DとL用||
 ||Rigs_Fox.blend|キツネ||
