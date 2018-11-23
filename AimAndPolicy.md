@@ -74,6 +74,11 @@ I hope that you create anything which greater than my works.
  * 接尾語  
    .L .R .Fr .Bk .Top .Bot
 
+# コーディング規約
+ * 4Tabを使用
+ * 1行80文字以下
+
+
 # 終端条件 Terminator
 
 # 開発の財源 Terminator
