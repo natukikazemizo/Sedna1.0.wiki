@@ -3,6 +3,10 @@
 [サンプルGifアニメーション](Sample_GifAnimation)    
 
 ## 自主制作アニメーション：
+### ドロシーの開発環境#0030 「フォルダツリー」
+[ニコニコ動画版](https://nico.ms/sm35034116)  
+[youtube版](https://youtu.be/L97rfQ7MrJU)  
+
 ### ドロシーの開発環境#0020 "DUET" 曲目：宇宙戦艦ヤマト～オープニングテーマ～
 [ニコニコ動画版](https://t.co/Y8y2gcjrQ8)  
 [youtube版](https://t.co/eQK7ZWCr0Q)  
