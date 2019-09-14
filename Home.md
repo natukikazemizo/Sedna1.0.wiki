@@ -26,7 +26,10 @@ Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩�
 * midiファイルからピアノのActionを生成するのにpythonのパッケージpretty_midiを使用しています。  
 
 ## 今後の作業予定
-[マイルストーン](https://github.com/natukikazemizo/sedna/milestones)を参照してください
+* 2019/12/21 冬アニメ公開
+* 2020/3/21 春アニメ公開
+* 2020/6/21 夏アニメ公開
+* 2020/9/21 秋アニメ公開
 ## システム構成
 * [システム構成](https://docs.google.com/presentation/d/1JgQaVYmk-JMiznoa0bGVD-wuJ9zwrB0QBWartSeHEcA/edit?usp=sharing)(Googleスライド)  
 * [.blendファイル](BlendFiles)  
