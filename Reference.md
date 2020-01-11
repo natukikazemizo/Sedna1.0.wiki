@@ -13,6 +13,9 @@
 [鐵道CAD製作所](http://www.geocities.jp/rail_cad/index.html)
 
 ### Blender関連
+
+[dskjal Eevee のセルルック技法まとめ](https://dskjal.com/blender/eevee-cell-shading.html)
+
 [はじめてのBlenderアドオン開発](https://legacy.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)  
 
 [tomo＠web](https://sites.google.com/site/tomo0web/home)
