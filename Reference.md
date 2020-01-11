@@ -1,8 +1,18 @@
 # 参考情報 Reference  
 ## 参考情報:Web
 
+### AviUtil関連
+[AviUtilの易しい使い方](https://aviutl.info/)
+
+[rigayaの日記兼メモ帳](https://rigaya34589.blog.fc2.com/)
+
+[L-SMASH Works r940 release1](https://pop.4-bit.jp/?page_id=7929)
+
+### 鉄道関連
+
 [鐵道CAD製作所](http://www.geocities.jp/rail_cad/index.html)
 
+### Blender関連
 [はじめてのBlenderアドオン開発](https://legacy.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)  
 
 [tomo＠web](https://sites.google.com/site/tomo0web/home)
