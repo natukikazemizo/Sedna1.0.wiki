@@ -20,7 +20,7 @@
 * GitHub 
      Readme.txt の管理のために、利用開始  
      本WikiもGitHubですね。
-## 音声
+## 音楽
 ### BGM		
 *	HURT RECORD	    
 	https://www.hurtrecord.com/  	  
