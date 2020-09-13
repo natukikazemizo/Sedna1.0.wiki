@@ -3,12 +3,12 @@
  * Gimp2.10.12  
      テクスチャを作るときにお世話になってます。
 ### アニメカラー		
- *	アニメカラーチャート ver.1.0（２０１３年３月１１日版）	
-	http://material.animehack.jp/	
-	©2006-2013 玉英・ZARASU.com		
- *	アニメカラー測定データ	
-	http://www.nekomataya.info/teck_info/taiyo_color/	
-	作者：ねこまたや	
+ *	アニメカラーチャート ver.1.0（２０１３年３月１１日版）  
+	http://material.animehack.jp/  
+	©2006-2013 玉英・ZARASU.com  	
+ *	アニメカラー測定データ  
+	http://www.nekomataya.info/teck_info/taiyo_color/  	
+	作者：ねこまたや  
 ## 映像
  * Gaim  
      ツイッターにアニメGIFをアップロードする際に利用
@@ -22,21 +22,21 @@
      本WikiもGitHubですね。
 ## 音声
 ### BGM		
-*	HURT RECORD	
-	https://www.hurtrecord.com/	
-	曲名：	
-	作曲：	
+*	HURT RECORD	  
+	https://www.hurtrecord.com/  	
+	曲名：	  
+	作曲：	  
 ### 声の出演		
 *	DDE	テキストーク
 		©2014 ちょぷり
 *	N	natukikazemizo	
 ## フォント		
-*	IPAフォント, IPAExフォント	
-	https://ipafont.ipa.go.jp/old/	
-	作者：IPA	
+*	IPAフォント, IPAExフォント  
+	https://ipafont.ipa.go.jp/old/    	
+	作者：IPA	  
 * 字幕フォント：		
 	しねきゃぷしょん	
-	https://www.vector.co.jp/soft/data/writing/se314690.html	
-	作者：chiphead 	
+	https://www.vector.co.jp/soft/data/writing/se314690.html  	
+	作者：chiphead 	  
 ## Blenderのアドオン
-https://github.com/Radivarig/UvSquares
+https://github.com/Radivarig/UvSquares  
