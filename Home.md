@@ -3,6 +3,11 @@
 [サンプルGifアニメーション](Sample_GifAnimation)    
 
 ## 自主制作アニメーション：
+
+### ドロシーの開発環境#0030 「恋人っぽく」
+[ニコニコ動画版](https://www.nicovideo.jp/watch/sm38663015)  
+[youtube版](https://youtu.be/D-_wl9iZHAA)  
+
 ### ドロシーの開発環境#0030 「フォルダツリー」
 [ニコニコ動画版](https://nico.ms/sm35034116)  
 [youtube版](https://youtu.be/L97rfQ7MrJU)  
@@ -26,8 +31,6 @@ Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩�
 * midiファイルからピアノのActionを生成するのにpythonのパッケージpretty_midiを使用しています。  
 
 ## 今後の作業予定
-* 2021/03/21 春アニメ公開
-* 2021/06/21 夏アニメ公開
 * 2021/09/21 秋アニメ公開
 * 2021/12/21 冬アニメ公開
 ## システム構成
