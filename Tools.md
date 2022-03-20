@@ -14,8 +14,10 @@
      ツイッターにアニメGIFをアップロードする際に利用
  * AviUtil  
      動画編集に利用
- * x246プラグイン
-     AviUtlでmp4出力するために利用
+     http://spring-fragrance.mints.ne.jp/aviutl/
+ * x246プラグイン  
+     AviUtlでmp4出力するために利用  
+     https://rigaya34589.blog.fc2.com/
  * Any Audio Converter  
      aviutilを動画サイト投稿に加工するのに利用
 ## バージョン管理 
