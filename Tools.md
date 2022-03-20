@@ -12,8 +12,10 @@
 ## 映像
  * Gaim  
      ツイッターにアニメGIFをアップロードする際に利用
- * aviutil  
+ * AviUtil  
      動画編集に利用
+ * x246プラグイン
+     AviUtlでmp4出力するために利用
  * Any Audio Converter  
      aviutilを動画サイト投稿に加工するのに利用
 ## バージョン管理 
