@@ -13,7 +13,7 @@
  * Gaim  
      ツイッターにアニメGIFをアップロードする際に利用
  * AviUtil  
-     動画編集に利用
+     動画編集に利用  
      http://spring-fragrance.mints.ne.jp/aviutl/
  * x246プラグイン  
      AviUtlでmp4出力するために利用  
