@@ -18,7 +18,7 @@
 
 **Materials**
 * [テーマ管理](https://docs.google.com/spreadsheets/d/1KIv0g0Si6Iu4HCHLKfSH6VxjEp0nUecnMUJn7HN2zvU/edit?usp=sharing)
-* [キャラクター](https://docs.google.com/spreadsheets/d/1-CQbKmNmUbcDoMpac9clkMlGkhk1-Y8eSSMr9D-_mT8/edit?usp=sharing)
+* [キャラクター](https://docs.google.com/document/d/1RVfo4jyTuvJRAn-cnjJM7ZJmLkL8JQns7_gMxWAObdg/edit?usp=sharing)
 * [道具](https://docs.google.com/spreadsheets/d/1SHXj7mUJWEN_0W9Daeei-BDd3cgxXtb2tWSGOe33BOY/edit?usp=sharing)
 * [設計書](SystemDesignDocuments)
 
