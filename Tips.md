@@ -19,3 +19,8 @@
 ## アドオン開発
 [はじめてのBlenderアドオン開発](https://legacy.gitbook.com/book/nutti/introduction-to-add-on-development-in-blender/details)  
 [Pythonで日本語が文字化けした場合のチェックポイント](http://d.hatena.ne.jp/artgear/20120122/1327226788)
+
+## Blender  
+### ドライバ  
+ * ドライバを設定したボーンのモディファイアを，ドライバを削除せずにモディファイアを削除した場合。  
+  -> Graph Editorを表示した状態で，モディファイアを削除したボーンを選択すると，ドライバが表示されるので，そこで削除なり修正なりできる。
