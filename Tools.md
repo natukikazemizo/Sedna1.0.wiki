@@ -42,5 +42,9 @@
 	しねきゃぷしょん	
 	https://www.vector.co.jp/soft/data/writing/se314690.html  	
 	作者：chiphead 	  
+## 統合開発環境
+2022年3月ごろまでEclipseを使用していましたが，EclipseでのBlender上のスクリプトができなくなったので，
+2022年4月ごろからはVSCodeを使用しています。
+
 ## Blenderのアドオン
 https://github.com/Radivarig/UvSquares  
