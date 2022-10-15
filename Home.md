@@ -34,6 +34,9 @@
 ## 作業フロー
 [作業フロー](https://docs.google.com/presentation/d/1gLOSmgMw4CKVLyQoWX_xRpznKi7cTtODrJ4pYbKbfgk/edit?usp=sharing)(Googleスライド)
 
+## wiki外ドキュメント変更履歴
+wiki外ドキュメント変更履歴(Off-wiki_document_changelog)
+
 ## 本プロジェクトについて
 |ページ|内容|
 |---|---|
