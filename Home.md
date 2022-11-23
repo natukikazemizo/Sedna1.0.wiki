@@ -28,6 +28,9 @@
 ## フォルダ構成と運用
 * [フォルダ構成と運用](https://docs.google.com/document/d/1f7Q08Eap9MCqxrOmrkw6zpUvVSJd9tJqtKEs0kYjH24/edit?usp=sharing)(Googleドキュメント)  
 
+## DDE#0050ファイルの使い方
+* [DDE#0050ファイルの使い方](https://docs.google.com/document/d/1J9GUJcwWM1Q4YzlQCkqj6IQkIK0Xb8z8Nf60W96hcCw/edit?usp=sharing)(Googleドキュメント)  
+
 ## タスク管理
 [タスク管理](https://docs.google.com/spreadsheets/d/1w9W4hoqAu6IpB3NDFco2QEChG7c-nqG_PMeA12Devko/edit?usp=sharing)(Googleスプレッドシート)
 
