@@ -14,7 +14,7 @@
 * [Tips](Tips)
 
 **Check Lists**
-* [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
+* [システム](chk_System)
 * [アニメーション](chk_Animation)
 
 **Materials**
