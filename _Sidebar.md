@@ -13,7 +13,7 @@
 * [リリース履歴](History)
 * [Tips](Tips)
 
-**Check Lists**
+**Check Lists / Productivity improvement**
 * [システム](chk_System)
 * [アニメーション](chk_Animation)
 
