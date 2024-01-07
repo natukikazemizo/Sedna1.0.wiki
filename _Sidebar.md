@@ -16,6 +16,7 @@
 **Check Lists / Productivity improvement**
 * [システム](chk_System)
 * [アニメーション](chk_Animation)
+* [リテイク予防策](RetakePreventionMeasures)
 
 **Materials**
 * [テーマ管理](https://docs.google.com/spreadsheets/d/1KIv0g0Si6Iu4HCHLKfSH6VxjEp0nUecnMUJn7HN2zvU/edit?usp=sharing)
