@@ -15,6 +15,7 @@
 
 **Check Lists**
 * [システム](https://docs.google.com/spreadsheets/d/1E5csCJpx2PyY3MxVj6cT24lZal_EB9TJLW4_kRHyb2c/edit?usp=sharing)
+* [アニメーション](chk_Animation)
 
 **Materials**
 * [テーマ管理](https://docs.google.com/spreadsheets/d/1KIv0g0Si6Iu4HCHLKfSH6VxjEp0nUecnMUJn7HN2zvU/edit?usp=sharing)
