@@ -1,0 +1,13 @@
+# アニメーションチェックリスト
+1. Squash and Stretch (潰しと伸ばし)
+2. Anticipation (予備動作)
+3. Staging (演出)
+4. Straight Ahead Action and Pose-to-Pose Action(逐次描きと原画による設計)
+5. Follow Through and Overlapping Action (あと追いの工夫)
+6. Slow In and Slow Out (両端詰め)
+7. Arcs (運動曲線)
+8. Secondary Action (副次アクション)
+9. Timing (タイミング)
+10. Exaggeration (誇張)
+11. Solid Drawing (実質感のある絵)
+12. Appeal (アピール)
