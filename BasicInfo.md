@@ -2,7 +2,7 @@
  - プロジェクト名:Sedna（セドナ）
  - 製作者:natukikazemizo(ナツキカゼミゾ)
  - 種別:.blenderファイル
- - 開発環境:Blender v4.0.0 (64bit) OS:Windows 11(64bit)  
+ - 開発環境:Blender v4.1.0 (64bit) OS:Windows 11(64bit)  
 　 CPU:Intel(R) CORE(TM) i9-9900K 3.6GHz Memory:64GB
  - 動作環境:開発環境以外では、未検証
  - 最終更新日:[History](History)参照
