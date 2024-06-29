@@ -75,6 +75,11 @@ Ctrl + Alt + S : Save Incremental
 ### 撮影
  * 本編で動かさないオブジェクトのコントローラは位置を決めたらDisableで非表示にする。動かしたり動かさなかったりするオブジェクトのコントローラはHideで非表示にする。
 
+### チェック
+ * 横着せずに、リグを消す。
+　
+
+
 ## Python
 ### VSCodeからPythonをデバッグする方法
 [pythonスクリプト開発環境構築（VSCode）](https://www.irid192.com/1-046a06762af34926b9ae254d727c733f!1-2759d372-b7d4-4209-ba3e-e27cfcf3ed2a.html)
