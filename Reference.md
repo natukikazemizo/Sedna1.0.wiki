@@ -36,6 +36,16 @@ http://cg.xyamu.net/Blender/
 Blender入門  
 http://www.blender3d.biz/  
 
+### クラス図／デザインパターン関連
+デザインパターン学習の優先順位  
+https://zenn.dev/bamboohouse/articles/3c901d53fcc6f2
+
+Mermaid.jsでデザインパターン全23個のクラス図を書いてみた  
+https://zenn.dev/taroman_zenn/articles/3c811b1245240d
+
+デザインパターン  
+https://refactoring.guru/ja/design-patterns
+
 ## 参考情報:書籍
 
 |タイトル|作者/翻訳者|
