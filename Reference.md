@@ -46,6 +46,9 @@ https://zenn.dev/taroman_zenn/articles/3c811b1245240d
 デザインパターン  
 https://refactoring.guru/ja/design-patterns
 
+【コードで分かるUMLシリーズ】クラス図の書きかた（集約とコンポジションの意味の違い）  
+https://qiita.com/azuki8/items/49e1add6ea838cd13734
+
 ## 参考情報:書籍
 
 |タイトル|作者/翻訳者|
