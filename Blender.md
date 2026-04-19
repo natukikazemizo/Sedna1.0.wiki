@@ -14,7 +14,7 @@
 | ボーンのIK設定 | × |  
 | CollectionのIndirect Only指定 | × |  
 ### 各機能の挙動
-* ParticleSystem
+* ParticleSystem  
 EmissionのFrame Start/End の指定がLink先で編集できないので、Linkしない方が良さそう。
 
 ### 全般
